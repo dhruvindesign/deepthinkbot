@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Think clearly. Decide confidently</title>
+  <meta name="description" content="An AI workspace that structures your reasoning, not just your answers." />
+  <meta property="og:title" content="Think clearly. Decide confidently" />
+  <meta property="og:description" content="An AI workspace that structures your reasoning, not just your answers." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />
+  <script>
+    (function () {
+      var mq = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+      if (!mq || !mq.matches) {
+        var d = document.documentElement;
+        d.classList.add('entrance', 'entrance-s2');
+        window.__heroFailsafe = setTimeout(function () {
+          d.classList.remove('entrance');
+          d.classList.add('hero-ready');
+        }, 3500);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
