@@ -4,17 +4,17 @@ import fs from 'node:fs';
 import path from 'node:path';
 import express, { type Request, type Response, type NextFunction } from 'express';
 import multer from 'multer';
-import { aiProvider, mapGeminiError } from './server/ai.ts';
+import { aiProvider, mapGeminiError } from './ai.ts';
 import {
   AttachmentValidationError,
   MAX_FILE_SIZE_BYTES,
   MAX_FILES_PER_UPLOAD,
   getStoredAttachments,
   processAndStoreFile,
-} from './server/attachments.ts';
-import { conversationRepo, deriveTitleFromMessage } from './server/store.ts';
-import { buildProjectZip } from './server/zip.ts';
-import type { ChatMessage, ChatMode, StreamEvent } from './src/types.ts';
+} from './attachments.ts';
+import { conversationRepo, deriveTitleFromMessage } from './store.ts';
+import { buildProjectZip } from './zip.ts';
+import type { ChatMessage, ChatMode, StreamEvent } from '../src/types.ts';
 
 const PORT = Number(process.env.PORT) || 3000;
 const IS_PROD = process.env.NODE_ENV === 'production';
